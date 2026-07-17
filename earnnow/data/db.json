@@ -1,0 +1,29 @@
+{
+  "users": {
+    "usr_l2whk8hzb": {
+      "uid": "usr_l2whk8hzb",
+      "name": "fahim",
+      "email": "ahfahimsylhet@gmail.com",
+      "password": "fahim",
+      "balance": 10,
+      "dailyCount": 5,
+      "totalAdsWatched": 5,
+      "lastAdTimestamp": "2026-07-14T12:51:49.647Z",
+      "activeAdSession": null,
+      "createdAt": "2026-07-14T12:23:19.150Z",
+      "cheatAttempts": 2,
+      "cheatLogs": [
+        "[CRITICAL] Claim attempt with no active ad session. (Possible API script bypass) at 2026-07-14T12:51:51.059Z",
+        "[CRITICAL] Claim attempt with no active ad session. (Possible API script bypass) at 2026-07-14T12:51:51.959Z"
+      ],
+      "suspicious": true
+    }
+  },
+  "withdrawals": [],
+  "settings": {
+    "adsterraDirectLink": "https://www.effectivecpmnetwork.com/wr5dqy3yq?key=28c6b023642525632c241929c3f00239",
+    "adsterraBannerCode": "",
+    "whatsappNumber": "01765777465",
+    "adPaymentAmount": 2
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "entities": {
+    "user": {
+      "title": "User Profile",
+      "description": "User account information and earnings details.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "balance": { "type": "number" },
+        "dailyCount": { "type": "number" },
+        "totalAdsWatched": { "type": "number" },
+        "lastAdTimestamp": { "type": "string" },
+        "activeAdSession": { "type": "object" },
+        "createdAt": { "type": "string" },
+        "banned": { "type": "boolean" },
+        "suspicious": { "type": "boolean" },
+        "cheatAttempts": { "type": "number" },
+        "cheatLogs": { "type": "array" }
+      }
+    },
+    "setting": {
+      "title": "System Settings",
+      "description": "Global ad payout and contact details.",
+      "type": "object",
+      "properties": {
+        "adsterraDirectLink": { "type": "string" },
+        "adsterraBannerCode": { "type": "string" },
+        "whatsappNumber": { "type": "string" },
+        "adPaymentAmount": { "type": "number" }
+      }
+    },
+    "withdrawal": {
+      "title": "Withdrawal Request",
+      "description": "Withdrawal details for payment.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "uid": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "method": { "type": "string" },
+        "accountNumber": { "type": "string" },
+        "amount": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "paidAt": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "user",
+      "description": "Collection of user profiles"
+    },
+    "settings/{settingId}": {
+      "schema": "setting",
+      "description": "System configuration documents"
+    },
+    "withdrawals/{withdrawalId}": {
+      "schema": "withdrawal",
+      "description": "User withdrawal requests"
+    }
+  }
+}

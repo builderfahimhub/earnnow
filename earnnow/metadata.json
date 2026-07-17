@@ -1,0 +1,6 @@
+{
+  "name": "EarnNow",
+  "description": "Paid-to-click / micro-earning platform with local wallet, ad watching, cashouts to bKash/Nagad, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
